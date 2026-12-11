@@ -1,8 +1,36 @@
-# rdkit-molecular-properties
-from rdkit import Chem
-from rdkit.Chem import Draw
-from rdkit.Chem import rdMolDescriptors
-aspirine = Chem.MolFromSmiles("CC(=O)OC1=CC=CC=C1C(=O)O")
-caffeine = Chem.MolFromSmiles("CN1C=NC2=C1C(=O)N(C(=O)N2C)C")
-print ("Aspirin Formula: ", rdMolDescriptors.CalcMolFormula(aspirin))
-print ("Caffeine Formula: ", rdMolDescriptors.CalcMolFormula(caffeine))
+RDKit Molecular Property Calculator
+
+Project Overview
+
+This is a beginner-level cheminformatics project developed using Python and RDKit.
+The aim of this project is to calculate basic molecular properties from SMILES notation.
+
+Objectives
+
+Understand SMILES notation.
+
+Convert SMILES into molecular structures using RDKit.
+
+Calculate molecular weight.
+
+Calculate LogP.
+
+Explore basic molecular descriptors.
+
+Technologies Used
+
+Python
+
+RDKit
+
+PyCharm
+
+Project Status
+
+Currently under development.
+
+More features and molecular property calculations will be added as the project progresses.
+
+Author
+
+Divya M
